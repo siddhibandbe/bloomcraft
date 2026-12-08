@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bouquet Details — BloomCraft Flower Shop</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sticky Header & Navigation -->
+  <section id="header">
+    <a href="index.html"><img src="./img/logo.png" class="logo" alt="BloomCraft Logo" /></a>
+
+    <div>
+      <ul id="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="shop.html">Shop</a></li>
+        <li><a href="blog.html">Flower Guide</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li id="lg-bag">
+          <a href="cart.html" aria-label="Shopping Cart">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="cart-count">0</span>
+          </a>
+        </li>
+        <a href="#" id="close" aria-label="Close Menu">
+          <i class="fa-solid fa-xmark"></i>
+        </a>
+      </ul>
+    </div>
+
+    <div id="mobile">
+      <a href="cart.html" aria-label="Shopping Cart">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count">0</span>
+      </a>
+      <i id="bar" class="fa-solid fa-outdent"></i>
+    </div>
+  </section>
+
+  <!-- Single Product Detail -->
+  <section id="prodetails" class="section-p1">
+    <div class="single-pro-image">
+      <img src="./img/flowers/fl1.png" width="100%" id="MainImg" alt="Crimson Velvet Roses Bouquet" />
+
+      <div class="small-img-group">
+        <div class="small-img-col">
+          <img src="./img/flowers/fl1.png" class="small-img" alt="Crimson Velvet Roses" />
+        </div>
+        <div class="small-img-col">
+          <img src="./img/flowers/fl2.png" class="small-img" alt="Sunlit Peony & Eucalyptus" />
+        </div>
+        <div class="small-img-col">
+          <img src="./img/flowers/fl3.png" class="small-img" alt="Pastel Tulip Meadow" />
+        </div>
+        <div class="small-img-col">
+          <img src="./img/flowers/fl4.png" class="small-img" alt="Blush Hydrangea Arrangement" />
+        </div>
+      </div>
+    </div>
+
+    <div class="single-pro-details">
+      <h6>Home / Bouquets</h6>
+      <h4 id="spro-title">Crimson Velvet Roses Bouquet</h4>
+      <h2 id="spro-price">&#8377;1,199</h2>
+
+      <select id="spro-option" aria-label="Select Bouquet Size">
+        <option value="">Select Size / Wrap</option>
+        <option value="Classic Kraft Wrap">Classic Kraft Wrap</option>
+        <option value="Luxury Linen Wrap">Luxury Linen Wrap</option>
+        <option value="Ceramic Vase Bundle">Ceramic Vase Bundle</option>
+      </select>
+
+      <input type="number" id="spro-qty" value="1" min="1" aria-label="Quantity" />
+      <button type="button" id="spro-add-btn" class="normal">Add To Cart</button>
+
+      <h4>Arrangement Details</h4>
+      <span id="spro-desc">
+        Hand-selected fresh stems harvested in the morning, trimmed to order, and wrapped
+        with botanical care instructions plus a complimentary handwritten gift note card.
+        Same-day local delivery available across city zones.
+      </span>
+    </div>
+  </section>
+
+  <!-- Related Bouquets -->
+  <section id="product2" class="section-p1 product-section">
+    <h2>Related Blooms</h2>
+    <p>Pair Your Arrangement With Fresh Seasonal Stems</p>
+    <div class="pro-container">
+      <div class="pro">
+        <img src="./img/flowers/fl9.png" alt="Apricot Carnation & Rose Mix" />
+        <div class="des">
+          <span>bloomcraft</span>
+          <h5>Apricot Carnation &amp; Rose Mix</h5>
+          <div class="star">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <h4>&#8377;1,149</h4>
+        </div>
+        <a href="#" data-id="fl9" data-name="Apricot Carnation & Rose Mix" data-price="1149" data-img="./img/flowers/fl9.png" aria-label="Add to Cart"><i class="fa-solid fa-cart-shopping cart"></i></a>
+      </div>
+
+      <div class="pro">
+        <img src="./img/flowers/fl10.png" alt="White Orchid Ceramic Pot" />
+        <div class="des">
+          <span>bloomcraft</span>
+          <h5>White Orchid Ceramic Pot</h5>
+          <div class="star">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <h4>&#8377;1,799</h4>
+        </div>
+        <a href="#" data-id="fl10" data-name="White Orchid Ceramic Pot" data-price="1799" data-img="./img/flowers/fl10.png" aria-label="Add to Cart"><i class="fa-solid fa-cart-shopping cart"></i></a>
+      </div>
+
+      <div class="pro">
+        <img src="./img/flowers/fl11.png" alt="Wild Chamomile & Daisy Bunch" />
+        <div class="des">
+          <span>bloomcraft</span>
+          <h5>Wild Chamomile &amp; Daisy Bunch</h5>
+          <div class="star">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <h4>&#8377;799</h4>
+        </div>
+        <a href="#" data-id="fl11" data-name="Wild Chamomile & Daisy Bunch" data-price="799" data-img="./img/flowers/fl11.png" aria-label="Add to Cart"><i class="fa-solid fa-cart-shopping cart"></i></a>
+      </div>
+
+      <div class="pro">
+        <img src="./img/flowers/fl12.png" alt="Burgundy Dahlia Bouquet" />
+        <div class="des">
+          <span>bloomcraft</span>
+          <h5>Burgundy Dahlia Bouquet</h5>
+          <div class="star">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <h4>&#8377;1,549</h4>
+        </div>
+        <a href="#" data-id="fl12" data-name="Burgundy Dahlia Bouquet" data-price="1549" data-img="./img/flowers/fl12.png" aria-label="Add to Cart"><i class="fa-solid fa-cart-shopping cart"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="section-p1">
+    <div class="col">
+      <img class="logo" src="./img/logo.png" alt="BloomCraft Logo" />
+      <h4>Contact</h4>
+      <p><strong>Address:</strong> 24 Blossom Street, Garden District</p>
+      <p><strong>Phone:</strong> +91 98200 12345 / 022 2222 365</p>
+      <p><strong>Hours:</strong> 09:00 - 19:00, Mon - Sat</p>
+    </div>
+
+    <div class="col">
+      <h4>About</h4>
+      <a href="about.html">About us</a>
+      <a href="#">Delivery Information</a>
+      <a href="#">Privacy Policy</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <div class="col">
+      <h4>My Account</h4>
+      <a href="#">Sign In</a>
+      <a href="cart.html">View Cart</a>
+      <a href="#">Track My Order</a>
+      <a href="contact.html">Help</a>
+    </div>
+
+    <div class="col install">
+      <h4>Install App</h4>
+      <p>From App Store or Google Play</p>
+      <div class="row">
+        <img src="./img/pay/app.jpg" alt="App Store" />
+        <img src="./img/pay/play.jpg" alt="Google Play" />
+      </div>
+      <p>Secured Payment Gateways</p>
+      <img src="./img/pay/pay.png" alt="Payment Gateways" />
+    </div>
+
+    <div class="copyright">
+      <p>&copy; 2026, BloomCraft Flower Shop — HTML CSS JS Project</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
